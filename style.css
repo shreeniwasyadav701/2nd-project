@@ -1,0 +1,202 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+header{
+    height:100vh;
+    background:url("Banner.jpeg");
+    background-size:cover;
+    background-position:center;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+.logo{
+    width:150px;
+}
+
+nav button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+.hero{
+    text-align:center;
+    margin-top:150px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h3{
+    margin:20px 0;
+}
+
+ .email-box{
+    margin-top:20px;
+}
+ 
+.email-box input{
+    width:350px;
+    padding:15px;
+}
+
+.email-box button{
+    padding:15px 20px;
+    background:red;
+    color:white;
+    border:none;
+}
+
+.movies{
+    padding:50px;
+}
+
+.movie-row{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+}
+
+.movie-row img{
+    width:220px;
+    height:300px;
+    border-radius:10px;
+}
+
+.movie-row img:hover{
+    transform:scale(1.08);
+    transition:0.3s;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:gray;
+}
+
+.featured{
+    padding:80px 50px;
+    background:#111;
+}
+
+.play-btn,
+.info-btn{
+    padding:12px 25px;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.movie-row img{
+    width:220px;
+    height:300px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.movie-row img:hover{
+    transform:scale(1.12);
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,0,0,0.8);
+}
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 50px;
+    background:rgba(0,0,0,0.8);
+    z-index:100;
+}
+.featured{
+    padding:80px 50px;
+    background:#111;
+}
+
+.play-btn,
+.info-btn{
+    padding:12px 25px;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.play-btn{
+    background:white;
+}
+
+.info-btn{
+    background:gray;
+    color:white;
+}
+
+.faq{
+    padding:50px;
+}
+
+.faq-box{
+    background:#333;
+    padding:20px;
+    margin:10px 0;
+    font-size:20px;
+}
+
+.faq-box:hover{
+    background:#444;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:35px;
+}
+
+.email-box input{
+    width:90%;
+    margin-bottom:10px;
+}
+
+.movie-row img{
+    width:150px;
+    height:220px;
+}
+
+nav{
+    padding:15px;
+}
+}
+
+/* header{
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url("images/banner.jpg");
+
+    background-size:cover;
+}
+
+.movie-row img:hover{
+    transform: scale(1.1);
+    transform: 0.3s;
+    background: #E50914;
+} */
